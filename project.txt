@@ -2,3 +2,5 @@ Ky eshte projekti im ne Git.
 Disa ndryshime te vogla...
 
 Po e perdori kete repo per detyre!
+
+Shtova edhe nje rresht te ri.
